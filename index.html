@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pavithra B — Software Engineer Portfolio</title>
+    <meta
+      name="description"
+      content="Personal engineering portfolio for Pavithra B, an entry-level Software Engineer specializing in Java, Spring Boot, React, MySQL, and AI-backed web applications."
+    />
+    <meta property="og:title" content="Pavithra B — Software Engineer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore completed projects, internships, technical skills, and resume of Pavithra B (B.E. ECE, 2026)."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f4f7fb] dark:bg-[#050810] text-[#0e1116] dark:text-[#eef2f7] antialiased selection:bg-[#2563eb]/20 selection:text-[#1e3a8a] dark:selection:bg-[#60a5fa]/30 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
